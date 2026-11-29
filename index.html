@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Books, Three Encounters</title>
+  <style>
+    :root { color-scheme: light; --ink:#203632; --muted:#5c6c63; --paper:#f4f1e8; --card:#fffdf8; --accent:#ae5439; --line:#d9d8ca; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Georgia,serif; }
+    .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; }
+    header { padding:24px 0; border-bottom:1px solid var(--line); }
+    .brand { font:700 11px system-ui,sans-serif; letter-spacing:.22em; text-transform:uppercase; }
+    .hero { display:grid; grid-template-columns:1.5fr 1fr; gap:60px; padding:80px 0 70px; align-items:end; }
+    .eyebrow, .number, .label { font:700 11px system-ui,sans-serif; letter-spacing:.16em; text-transform:uppercase; }
+    .eyebrow, .number { color:var(--accent); }
+    h1,h2,h3,p { margin-top:0; } h1 { font-size:clamp(48px,8vw,94px); line-height:.98; letter-spacing:-.055em; margin:16px 0 24px; font-weight:normal; }
+    .intro { font-size:19px; max-width:540px; margin-bottom:0; }
+    .aside { border-left:1px solid var(--line); padding-left:26px; color:var(--muted); font-size:15px; }
+    .aside strong { color:var(--ink); }
+    .section-head { display:flex; justify-content:space-between; gap:20px; align-items:baseline; border-top:1px solid var(--ink); padding-top:20px; margin-bottom:28px; }
+    .section-head h2 { font-size:30px; font-weight:normal; margin-bottom:0; }
+    .section-head span { font:11px system-ui,sans-serif; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
+    .books { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .book { background:var(--card); border:1px solid var(--line); padding:18px; display:flex; flex-direction:column; }
+    figure { margin:0; }
+    .cover { width:100%; height:240px; display:block; object-fit:contain; background:#e8e7de; }
+    figcaption { padding-top:8px; font:12px/1.45 system-ui,sans-serif; color:var(--muted); }
+    .number { margin:23px 0 12px; } h3 { font-size:26px; line-height:1.15; margin-bottom:6px; font-weight:normal; }
+    .author { color:var(--muted); font-style:italic; margin-bottom:22px; }
+    .label { display:block; color:var(--accent); margin-bottom:8px; }
+    .placeholder { border-top:1px solid var(--line); padding-top:17px; color:#59655e; font-size:15px; }
+    .closing { margin:65px 0; padding:28px 0; border-top:1px solid var(--line); color:var(--muted); max-width:760px; }
+    .closing h2 { font-size:22px; color:var(--ink); font-weight:normal; margin-bottom:8px; }
+    a { color:inherit; text-underline-offset:3px; }
+    footer { border-top:1px solid var(--line); padding:20px 0 32px; font:11px system-ui,sans-serif; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
+    @media(max-width:760px) { .hero { grid-template-columns:1fr; gap:28px; padding:55px 0; } .books { grid-template-columns:1fr; } .book { max-width:560px; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap brand">A small library / Three books</div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <div class="eyebrow">Notes from the shelves · 01—03</div>
+        <h1 id="page-title">Three Books,<br>Three Encounters</h1>
+        <p class="intro">A record of three books checked out of the library—and the ideas, images, and questions they leave behind.</p>
+      </div>
+      <div class="aside"><strong>A note on Babel</strong><p>In Jorge Luis Borges’s “The Library of Babel,” the library contains every possible book, but finding meaning among them is another matter. These three selections offer a much smaller place to begin.</p></div>
+    </section>
+    <section aria-labelledby="books-title">
+      <div class="section-head"><h2 id="books-title">On the reading table</h2><span>Three selections</span></div>
+      <div class="books">
+        <article class="book">
+          <figure><img class="cover" src="assets/transportation.webp" alt="Painting of a futuristic blue vehicle with oversized exposed wheels against orange mountains."><figcaption>Accompanying visual: a futuristic vehicle painting, selected for the transportation section.</figcaption></figure>
+          <div class="number">Selection 01 · page 111</div><h3>Transportation: Cars</h3><p class="author">A study in surface and form</p>
+          <div class="placeholder">
+            <span class="label">The page</span>
+            <p>This page features a painted coupé with exposed wheels, made for a 2004 <em>INTERSECTION</em> commission. The image emphasizes smooth, continuous bodywork and the reflections that move across its surfaces.</p>
+            <span class="label">Design observation</span>
+            <p>Those flowing surfaces offer a contrast to the sharper, faceted styling described as “twisted planes.” The exposed wheels keep the machinery visible, while the reflections help give the stationary form a sense of movement.</p>
+          </div>
+        </article>
+        <article class="book">
+          <figure><img class="cover" src="assets/sculpture.jpg" alt="Gallery sculpture made from a mass of colorful figures and objects held together by cables."><figcaption>Accompanying visual: an assemblage of colorful figures and objects bound with cables.</figcaption></figure>
+          <div class="number">Selection 02 · pages 14–15</div><h3>Crushed-metal sculpture</h3><p class="author">Material, tension, and space</p>
+          <div class="placeholder">
+            <span class="label">The spread</span>
+            <p>Across these pages, compressed metal forms and slender cables occupy a concrete room. The accumulation of metal gives the sculpture a dense, irregular presence against its architectural setting.</p>
+            <span class="label">Design observation</span>
+            <p>The contrast between the dense, crushed forms and the thin cables draws attention to weight, tension, and balance. The spare concrete setting makes the mass of material feel especially conspicuous.</p>
+          </div>
+        </article>
+        <article class="book">
+          <figure><img class="cover" src="assets/ars-longa-mural.jpg" alt="Mural showing a robed figure beneath a ribbon bearing the words ars longa, vita brevis."><figcaption>Accompanying visual: a mural bearing the phrase “Ars longa, vita brevis,” not a depiction of Jansen’s machines.</figcaption></figure>
+          <div class="number">Selection 03</div><h3>Ars longa, vita brevis</h3><p class="author">Essay by Trevor Smith</p>
+          <div class="placeholder">
+            <span class="label">The essay</span>
+            <p>Trevor Smith describes Theo Jansen working on the beach at Scheveningen and using a genetic algorithm to find efficient leg proportions for his walking machines.</p>
+            <span class="label">Design observation</span>
+            <p>The leg proportions connect computational experimentation to movement in a real environment. The beach and the algorithm together suggest a design process that brings calculation into conversation with the conditions in which the machines move.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="closing" aria-labelledby="closing-title">
+      <h2 id="closing-title">A connection to Babel</h2>
+      <p>In Borges’s library, abundance does not automatically produce understanding. These three selections suggest a smaller, more deliberate way of looking: comparing the surfaces of a car, the tension in a sculpture, and the movement of a walking machine. Each offers a different entry point into the question of how form carries meaning.</p>
+      <p>Reading: Jorge Luis Borges, <a href="https://sites.evergreen.edu/politicalshakespeares/wp-content/uploads/sites/226/2015/12/Borges-The-Library-of-Babel.pdf">“The Library of Babel”</a>.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Reading notes / Three Books, Three Encounters</div></footer>
+</body>
+</html>
